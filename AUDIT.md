@@ -5,6 +5,6 @@ Every module in this edition was listened to and compared, word by word, against
 - Modules checked: 200 of 200.
 - Print pages covered: 1331 (print pages 1 to 1331).
 - Parts checked: 7,104.
-- Words checked: 749,342.
+- Words checked: 746,415.
 
 Differences found by the listening checks were examined and settled before this edition was assembled; the final check found no part whose spoken words differ from the printed text. The detailed receipts are in the audit-receipts folder.
